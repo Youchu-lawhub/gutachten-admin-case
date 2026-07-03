@@ -1,0 +1,23 @@
+# User config (generated at runtime, not distributed)
+.user-config.md
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Verification logs (generated per session)
+verification-log.md
+
+# Test outputs (generated per session)
+test-output/
+outputs/
+*.bak
+
+# Local working directory artifacts
+case-summary.md
+outline.md
+_case_meta.md
+gutachten-report.md
